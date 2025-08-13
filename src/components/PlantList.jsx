@@ -1,6 +1,8 @@
-import PlantItem from "./PlantItem";
+import { useCart } from "../CartContext";
+import PlantItem from "./PlantItem"
 
-export default function PlantList({ plants, addToCart }) {
+export default function PlantList({ plants }) {
+  const { addToCart } = useCart();
   return (
     <div className="plants1">
       <h2>Plants</h2>

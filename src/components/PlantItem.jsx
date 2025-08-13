@@ -1,4 +1,7 @@
-export default function PlantItem({ plant, addToCart }) {
+import { useCart } from "../CartContext";
+
+export default function PlantItem({ plant }) {
+  const { addToCart } = useCart();
   return (
     <li className="plants3">
       <figure>{plant.image}</figure>
