@@ -1,0 +1,56 @@
+.page {
+    display: flex;
+    flex-direction: row;
+}
+.plants1 {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+}
+
+.plants2 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding-inline: 20px;
+    gap: 10px;
+}
+
+.plants3 {
+    display: flex;
+    flex-direction: column; 
+    justify-content: flex-end;
+    align-items: stretch;
+    border: 1px solid rgb(214, 214, 214);
+    border-radius: 10px;
+    width: 8rem;
+    height: 8rem;
+    padding: 10px;
+}
+
+figure {
+    padding: 0;
+    margin: 0;
+    font-size: 5rem;
+    text-align: center;
+}
+
+.toCart {
+    list-style: none;
+}
+
+.toCart2 {
+    border-bottom: 1px solid rgb(214, 214, 214);
+    width: 8rem;
+    padding-bottom: 2px;
+    font-size: 20px;
+}
+
+.toCart2 button {
+    width: 50px;
+}
+
+.toCart3 {
+    display: flex;
+    justify-content: space-around;
+}
