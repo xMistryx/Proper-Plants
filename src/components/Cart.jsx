@@ -1,6 +1,8 @@
-import CartItem from "./CartItem";
+import { useCart } from "../CartContext";
+import CartItem from "./CartItem"
 
-export default function Cart({ cart, increaseQty, decreaseQty }) {
+export default function Cart() {
+  const { cart, increaseQty, decreaseQty } = useCart();
   return (
     <section className="cart">
       <h2>Cart</h2>

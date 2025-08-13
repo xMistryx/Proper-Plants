@@ -1,4 +1,7 @@
-export default function CartItem({ item, increaseQty, decreaseQty }) {
+import { useCart } from "../CartContext";
+
+export default function CartItem({ item }) {
+  const { increaseQty, decreaseQty } = useCart();
   return (
     <li className="toCart2">
       {item.image} {item.name}
